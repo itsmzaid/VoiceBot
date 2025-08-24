@@ -1,0 +1,50 @@
+# Ignore Frontend and Backend dependencies
+Frontend/node_modules
+Backend/node_modules
+
+# Ignore build outputs
+Frontend/dist
+Frontend/dist-ssr
+Backend/dist
+Backend/dist-ssr
+
+# Ignore logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Ignore storage/logs in backend
+Backend/storage/logs
+
+# Local environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env.test.local
+.env.production.local
+.env.development.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Ignore system files
+Thumbs.db
+# Env files
+*.env
+*.env.*
+Backend/.env*
+Frontend/.env*
